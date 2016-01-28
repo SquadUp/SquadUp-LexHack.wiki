@@ -14,6 +14,8 @@ This page lists the features that SquadUp will have and their implementation.
     - first_name
     - last_name
     - email
+- User::Location
+    
 - Location
     - [{}]
         - user_id
