@@ -9,6 +9,7 @@
     - first_name
     - last_name
     - email
+    - avatar_uri
 - User::Location
   - user::{}
     - current_location_id
@@ -30,7 +31,7 @@
   - squad::{}
     - name
     - description
-    - picture
+    - avatar_uri
 - Squad::Membership
   - squad::[{}]
     - user_id
@@ -67,3 +68,9 @@
   - event:[{}]
     - user_id
     - car_id(-1 if not determined)
+- Payments::Identity
+  - payment::{}
+    - to_user_id
+    - from_user_id
+    - amount
+    - status(0[not payed] || 1[payed])
