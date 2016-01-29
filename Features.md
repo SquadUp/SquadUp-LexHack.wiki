@@ -1,3 +1,20 @@
+# Service Priority
+[ ] Authentication
+[ ] User::Identity
+[ ] Squad::Identity
+[ ] Squad::Membership
+[ ] Event::Identity
+[ ] User::Location
+[ ] Event::Time
+[ ] Event::Squad_Membership
+[ ] Event::User_Membership
+[ ] Car::Identity
+[ ] Car::Rides
+[ ] Poll::Identity
+[ ] Poll::Options
+[ ] Poll:Votes
+[ ] Payments::Identity
+
 # Services
 - Authentication
   - user::[{}]
